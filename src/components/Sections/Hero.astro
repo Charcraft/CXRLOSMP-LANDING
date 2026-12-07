@@ -86,12 +86,12 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         if (loaded) return;
         loaded = true;
         try {
-          const [{ TokyoScene }, { getDeviceTier }] = await Promise.all([
-            import('../../lib/three/TokyoScene.js'),
+          const [{ CityScene }, { getDeviceTier }] = await Promise.all([
+            import('../../lib/three/CityScene.js'),
             import('../../lib/responsive.js'),
           ]);
           const deviceTier = getDeviceTier();
-          const scene = new TokyoScene(canvas);
+          const scene = new CityScene(canvas);
           await scene.init(deviceTier);
           // Cap DPR a 1.5 para LCP/performancia (TokyoScene usa min(dpr,2) por defecto)
           try {

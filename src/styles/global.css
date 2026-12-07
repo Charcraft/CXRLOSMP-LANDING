@@ -932,3 +932,10 @@ header[role="banner"] {
 .cms-stamp { margin-top: .75rem; display: inline-flex; align-items: center; gap: .5rem; font: 500 .8rem/1.4 'JetBrains Mono', monospace; color: var(--color-fusion-text-muted, #a8a8b8); }
 .cms-stamp a { color: var(--color-fusion-highlight, #f2e852); text-decoration: underline; text-underline-offset: 3px; }
 .cms-stamp-dot { width: .5rem; height: .5rem; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 3px rgba(61, 220, 132, .2); }
+
+/* Ciudad 3D del hero: aparece suave cuando la escena está lista */
+#hero-canvas { opacity: 0; transition: opacity 1.4s ease; }
+#hero-canvas.is-ready { opacity: 1; }
+/* Sombra al centro del hero: el texto siempre se lee sobre la ciudad */
+#hero::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(ellipse 58% 52% at 50% 52%, rgba(8, 3, 9, 0.78) 0%, rgba(8, 3, 9, 0.45) 55%, rgba(8, 3, 9, 0.1) 100%); }
