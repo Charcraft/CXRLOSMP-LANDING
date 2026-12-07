@@ -928,3 +928,7 @@ header[role="banner"] {
     will-change: auto;
   }
 }
+/* Sello del CMS en el pie: dice de dónde sale el contenido de la landing */
+.cms-stamp { margin-top: .75rem; display: inline-flex; align-items: center; gap: .5rem; font: 500 .8rem/1.4 'JetBrains Mono', monospace; color: var(--color-fusion-text-muted, #a8a8b8); }
+.cms-stamp a { color: var(--color-fusion-highlight, #f2e852); text-decoration: underline; text-underline-offset: 3px; }
+.cms-stamp-dot { width: .5rem; height: .5rem; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 3px rgba(61, 220, 132, .2); }

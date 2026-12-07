@@ -1,0 +1,403 @@
+{
+  "generated_at": "2026-12-04T16:03:19.463100Z",
+  "documents": [
+    {
+      "document_id": "01a241ad-2070-716c-9698-cabb3bd3fdce",
+      "title": "Primer Comentario en Blog",
+      "slug": "primer-comentario-en-blog",
+      "content_type": "DEV_BLOG",
+      "metadata_values": {
+        "excerpt": "Esmiprimercomentario",
+        "reading_time": 1,
+        "canonical_tag": "1"
+      },
+      "canvas_blocks": [
+        {
+          "block_id": "01a241ad-206d-7580-8938-cbd0454114c6",
+          "block_type": "PARAGRAPH",
+          "order_index": 1,
+          "content_payload": {
+            "text": "Este es el primer comentario del cms de la persona mas exitosa del mundo"
+          },
+          "style_config": null
+        }
+      ],
+      "frozen_template": {
+        "template_id": "01a23f85-ef2c-7dae-b391-7fcaf12f62da",
+        "name": "Bitácora técnica",
+        "layout_structure": {
+          "regions": [
+            "header",
+            "main_canvas",
+            "footer"
+          ],
+          "skin": "sns-chat"
+        },
+        "metadata_contract": [
+          {
+            "field_key": "excerpt",
+            "expected_type": "STRING",
+            "is_required": true
+          },
+          {
+            "field_key": "reading_time",
+            "expected_type": "INT",
+            "is_required": true
+          },
+          {
+            "field_key": "canonical_tag",
+            "expected_type": "STRING",
+            "is_required": true
+          }
+        ],
+        "allow_published_edit": false
+      },
+      "published_at": "2026-12-04T15:29:58.320090Z"
+    },
+    {
+      "document_id": "01a23f85-ef34-7dab-a390-f86ff4d9d264",
+      "title": "FileShifter: de un solo archivo a MVVM limpio",
+      "slug": "fileshifter-mvvm",
+      "content_type": "DEV_BLOG",
+      "metadata_values": {
+        "excerpt": "Modelos y UiStates separados, cada uno en su archivo, siguiendo MVVM.",
+        "reading_time": 1,
+        "canonical_tag": "android"
+      },
+      "canvas_blocks": [
+        {
+          "block_id": "01a23f85-ef2f-7b1d-b778-7776d8de301f",
+          "order_index": 1,
+          "style_config": null,
+          "block_type": "HEADING",
+          "content_payload": {
+            "text": "Lo que pidió la revisión",
+            "level": 2
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2f-7bfb-b0fb-d6a759d3aa01",
+          "order_index": 2,
+          "style_config": null,
+          "block_type": "PARAGRAPH",
+          "content_payload": {
+            "text": "Modelos y UiStates separados, cada uno en su archivo, siguiendo MVVM."
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2f-7e2f-b398-38c800d31fb4",
+          "order_index": 3,
+          "style_config": null,
+          "block_type": "LIST",
+          "content_payload": {
+            "items": [
+              "22 modelos en domain/model",
+              "12 UiState junto a su pantalla",
+              "Repositorios con contrato e implementación"
+            ]
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2f-7376-80e8-f0f696093f02",
+          "order_index": 4,
+          "style_config": null,
+          "block_type": "PARAGRAPH",
+          "content_payload": {
+            "text": "El resultado: pantallas que solo dibujan, ViewModels que solo deciden y datos que no se mezclan con la vista."
+          }
+        }
+      ],
+      "frozen_template": {
+        "template_id": "01a23f85-ef2c-7dae-b391-7fcaf12f62da",
+        "name": "Bitácora técnica",
+        "layout_structure": {
+          "regions": [
+            "header",
+            "main_canvas",
+            "footer"
+          ],
+          "skin": "sns-chat"
+        },
+        "metadata_contract": [
+          {
+            "field_key": "excerpt",
+            "expected_type": "STRING",
+            "is_required": true
+          },
+          {
+            "field_key": "reading_time",
+            "expected_type": "INT",
+            "is_required": true
+          },
+          {
+            "field_key": "canonical_tag",
+            "expected_type": "STRING",
+            "is_required": true
+          }
+        ],
+        "allow_published_edit": false
+      },
+      "published_at": "2026-12-04T05:27:51.860000Z"
+    },
+    {
+      "document_id": "01a23f85-ef34-700b-b787-469b7f3bdf31",
+      "title": "Por qué mi CMS no sirve contenido al público",
+      "slug": "cms-sin-publico",
+      "content_type": "DEV_BLOG",
+      "metadata_values": {
+        "excerpt": "Mi CMS solo guarda, revisa y aprueba contenido. Cuando publico, avisa a un pipeline que compila el blog y la landing como sitios estáticos.",
+        "reading_time": 1,
+        "canonical_tag": "arquitectura"
+      },
+      "canvas_blocks": [
+        {
+          "block_id": "01a23f85-ef2f-7c2c-a52e-599f1f12e81b",
+          "order_index": 1,
+          "style_config": null,
+          "block_type": "HEADING",
+          "content_payload": {
+            "text": "El CMS administra, no publica",
+            "level": 2
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2f-7f3a-a714-3b207224b8ae",
+          "order_index": 2,
+          "style_config": null,
+          "block_type": "PARAGRAPH",
+          "content_payload": {
+            "text": "Mi CMS solo guarda, revisa y aprueba contenido. Cuando publico, avisa a un pipeline que compila el blog y la landing como sitios estáticos."
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2f-7fd6-9855-cd072e60d3a3",
+          "order_index": 3,
+          "style_config": null,
+          "block_type": "PARAGRAPH",
+          "content_payload": {
+            "text": "Así el sitio público no depende de que la API esté despierta, y la base de datos nunca queda expuesta."
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2f-7008-8598-413a60028788",
+          "order_index": 4,
+          "style_config": null,
+          "block_type": "CODE",
+          "content_payload": {
+            "language": "http",
+            "code": "POST /api/v1/documents/{id}/publish\n→ congela la plantilla\n→ avisa al pipeline estático"
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2f-7cf4-9d6c-3f109d493d61",
+          "order_index": 5,
+          "style_config": null,
+          "block_type": "QUOTE",
+          "content_payload": {
+            "text": "Si la API se cae, el blog sigue en pie."
+          }
+        }
+      ],
+      "frozen_template": {
+        "template_id": "01a23f85-ef2c-7dae-b391-7fcaf12f62da",
+        "name": "Bitácora técnica",
+        "layout_structure": {
+          "regions": [
+            "header",
+            "main_canvas",
+            "footer"
+          ],
+          "skin": "sns-chat"
+        },
+        "metadata_contract": [
+          {
+            "field_key": "excerpt",
+            "expected_type": "STRING",
+            "is_required": true
+          },
+          {
+            "field_key": "reading_time",
+            "expected_type": "INT",
+            "is_required": true
+          },
+          {
+            "field_key": "canonical_tag",
+            "expected_type": "STRING",
+            "is_required": true
+          }
+        ],
+        "allow_published_edit": false
+      },
+      "published_at": "2026-12-04T05:27:51.860000Z"
+    },
+    {
+      "document_id": "01a23f85-ef31-7f71-aa89-d1e58be64bdb",
+      "title": "Landing CXRLOSMP",
+      "slug": "landing-cxrlosmp",
+      "content_type": "LANDING_PAGE",
+      "metadata_values": {
+        "hero_kicker": "Hola, soy Carlos · Estudio Ingeniería en Software en Chiapas",
+        "hero_title": "Construyo webs rápidas que convierten",
+        "hero_subtitle": "Hago landings que cargan en segundos y apps en Python que ahorran horas de trabajo manual.",
+        "cta_url": "https://cxrlosmp-landing.vercel.app/#contacto",
+        "seo_description": "Portafolio de Carlos Martínez: landings rápidas, apps en Python y proyectos con IA."
+      },
+      "canvas_blocks": [
+        {
+          "block_id": "01a23f85-ef2e-7764-a259-989b1880e419",
+          "order_index": 1,
+          "style_config": null,
+          "block_type": "SECTION",
+          "content_payload": {
+            "title": "Sobre mí",
+            "body": "Estudiante de Ingeniería en Software en Chiapas. Hago landings con HTML, CSS y JavaScript, y herramientas en Python.",
+            "cta_label": "Ver proyectos",
+            "cta_url": "#proyectos"
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2e-7739-92f5-2ce3d852a77f",
+          "order_index": 2,
+          "style_config": null,
+          "block_type": "SECTION",
+          "content_payload": {
+            "title": "Qué ofrezco",
+            "body": "Sitios que cargan rápido, apps móviles offline y automatizaciones que ahorran horas.",
+            "cta_label": "Contáctame",
+            "cta_url": "#contacto"
+          }
+        },
+        {
+          "block_id": "01a23f85-ef2e-75fc-80a1-6ae6abae487f",
+          "order_index": 3,
+          "style_config": null,
+          "block_type": "LIST",
+          "content_payload": {
+            "title": "Stack",
+            "items": [
+              "HTML, CSS y JavaScript",
+              "Python y FastAPI",
+              "Kotlin y Jetpack Compose",
+              "React con TypeScript"
+            ]
+          }
+        }
+      ],
+      "frozen_template": {
+        "template_id": "01a23f85-ef2c-7e1e-ae54-3d372635936c",
+        "name": "Landing profesional",
+        "layout_structure": {
+          "regions": [
+            "hero",
+            "sections",
+            "projects",
+            "contact"
+          ],
+          "skin": "tokyo-night"
+        },
+        "metadata_contract": [
+          {
+            "field_key": "hero_kicker",
+            "expected_type": "STRING",
+            "is_required": true
+          },
+          {
+            "field_key": "hero_title",
+            "expected_type": "STRING",
+            "is_required": true
+          },
+          {
+            "field_key": "hero_subtitle",
+            "expected_type": "STRING",
+            "is_required": true
+          },
+          {
+            "field_key": "cta_url",
+            "expected_type": "URL",
+            "is_required": true
+          },
+          {
+            "field_key": "seo_description",
+            "expected_type": "STRING",
+            "is_required": true
+          }
+        ],
+        "allow_published_edit": true
+      },
+      "published_at": "2026-12-04T05:27:51.857000Z"
+    }
+  ],
+  "projects": [
+    {
+      "project_id": "01a23f85-ef3e-7c44-b905-0d561f9e3252",
+      "name": "FileShifter",
+      "slug": "fileshifter",
+      "kind": "PROYECTO",
+      "status": "DESPLEGADO",
+      "summary": "App Android para convertir, editar y escanear documentos. 100% offline y sin anuncios.",
+      "url": null,
+      "repo_url": "https://github.com/Charcraft/FileShifter",
+      "stack": [
+        "Kotlin",
+        "Jetpack Compose",
+        "Room"
+      ],
+      "featured_on_landing": true,
+      "sort_order": 1,
+      "updated_at": "2026-12-04T05:27:51.870150Z"
+    },
+    {
+      "project_id": "01a23f85-ef3e-71f5-9253-a305a1cc6350",
+      "name": "CXRLOSMP Landing",
+      "slug": "cxrlosmp-landing",
+      "kind": "PROYECTO",
+      "status": "DESPLEGADO",
+      "summary": "Mi portafolio con escena de Tokio en Three.js, sonido y animaciones estilo Persona.",
+      "url": "https://cxrlosmp-landing.vercel.app",
+      "repo_url": "https://github.com/Charcraft/CXRLOSMP-LANDING",
+      "stack": [
+        "Astro",
+        "GSAP",
+        "Three.js"
+      ],
+      "featured_on_landing": true,
+      "sort_order": 2,
+      "updated_at": "2026-12-04T05:27:51.870162Z"
+    },
+    {
+      "project_id": "01a23f85-ef3e-785b-a57f-33c0b8d7cb1e",
+      "name": "V.I.T.A.L.I.S.",
+      "slug": "vitalis",
+      "kind": "PROYECTO",
+      "status": "DESPLEGADO",
+      "summary": "Monitoreo de salud de astronautas offline, con triaje determinista. NASA Space Apps 2026.",
+      "url": null,
+      "repo_url": "https://github.com/Charcraft/vitalis-astronaut-health",
+      "stack": [
+        "Python",
+        "Three.js"
+      ],
+      "featured_on_landing": true,
+      "sort_order": 3,
+      "updated_at": "2026-12-04T05:27:51.870172Z"
+    },
+    {
+      "project_id": "01a23f85-ef3e-78fa-bece-eeb61e788d0a",
+      "name": "BotPublicador IA",
+      "slug": "bot-publicador",
+      "kind": "PROYECTO",
+      "status": "DESPLEGADO",
+      "summary": "App en Streamlit con 6 bots sociales y publicación real en página de Facebook.",
+      "url": null,
+      "repo_url": null,
+      "stack": [
+        "Python",
+        "Streamlit",
+        "Ollama"
+      ],
+      "featured_on_landing": true,
+      "sort_order": 4,
+      "updated_at": "2026-12-04T05:27:51.870182Z"
+    }
+  ]
+}

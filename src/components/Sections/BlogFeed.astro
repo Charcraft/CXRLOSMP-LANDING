@@ -1,0 +1,60 @@
+---
+// Últimas entradas del blog SNS. Salen del CMS al compilar; cada tarjeta abre la conversación en el blog.
+import { BLOG_URL, fmtDate, type CmsPost } from '../../lib/cms';
+interface Props { posts: CmsPost[] }
+const { posts } = Astro.props;
+const latest = posts.slice(0, 3);
+---
+
+{latest.length > 0 && (
+  <section id="blog" class="blogfeed py-20 md:py-28 px-4 sm:px-6 lg:px-8" aria-labelledby="blog-title" style="scroll-margin-top: var(--header-h);">
+    <div class="max-w-7xl mx-auto">
+      <h2 id="blog-title" class="section-title text-center">Desde mi <span>blog</span></h2>
+      <p class="blogfeed-lead">Notas cortas de lo que construyo, en formato de chat. Las escribo y publico desde mi CMS.</p>
+      <ol class="blogfeed-list">
+        {latest.map((p, i) => (
+          <li class="blogfeed-item" style={`--i:${i}`}>
+            <a class="blogfeed-card" href={p.url} target="_blank" rel="noopener">
+              <span class="blogfeed-meta">
+                <span class="blogfeed-tag">#{p.tag}</span>
+                <time datetime={p.publishedAt}>{fmtDate(p.publishedAt)}</time>
+                <span>{p.minutes} min</span>
+              </span>
+              <span class="blogfeed-title">{p.title}</span>
+              {p.excerpt && <span class="blogfeed-excerpt">{p.excerpt}</span>}
+              <span class="blogfeed-go">Leer la conversación <span aria-hidden="true">→</span></span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      <p class="blogfeed-more">
+        <a class="btn-p5 inline-flex" href={BLOG_URL} target="_blank" rel="noopener"><span>Abrir el blog</span></a>
+      </p>
+    </div>
+  </section>
+)}
+
+<style>
+  .blogfeed-lead { text-align: center; color: var(--color-fusion-text-muted, #a8a8b8); max-width: 38rem; margin: -1.5rem auto 2.5rem; }
+  .blogfeed-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .blogfeed-item { transform: rotate(calc((var(--i) - 1) * -1.2deg)); }
+  .blogfeed-card {
+    position: relative; display: flex; flex-direction: column; gap: .75rem; height: 100%;
+    padding: 1.5rem 1.5rem 1.25rem; color: #0a0a0f; background: #f4f1ea; text-decoration: none;
+    clip-path: polygon(0 0, 100% 3%, 98% 100%, 2% 96%);
+    box-shadow: 8px 8px 0 #d92323;
+    transition: transform .35s cubic-bezier(.2,.9,.25,1.3), box-shadow .35s ease;
+  }
+  .blogfeed-card:hover, .blogfeed-card:focus-visible { transform: translate(-4px, -6px) rotate(-1deg); box-shadow: 14px 14px 0 #d92323; }
+  .blogfeed-card:focus-visible { outline: 3px solid #f2e852; outline-offset: 4px; }
+  .blogfeed-meta { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; font: 600 .75rem/1 'JetBrains Mono', monospace; color: #55525c; }
+  .blogfeed-tag { background: #0a0a0f; color: #f2e852; padding: .3rem .5rem; transform: skewX(-12deg); }
+  .blogfeed-title { font: 800 1.25rem/1.25 'Noto Sans JP', system-ui, sans-serif; }
+  .blogfeed-excerpt { color: #3a3842; line-height: 1.5; }
+  .blogfeed-go { margin-top: auto; font-weight: 700; color: #d92323; }
+  .blogfeed-more { display: flex; justify-content: center; margin-top: 2.5rem; }
+  @media (prefers-reduced-motion: reduce) {
+    .blogfeed-item { transform: none; }
+    .blogfeed-card, .blogfeed-card:hover { transition: none; transform: none; }
+  }
+</style>

@@ -1,9 +1,11 @@
 ---
+import type { Cms } from '../../lib/cms';
 interface Props {
   profile: any;
+  cms: Cms;
 }
-const { profile } = Astro.props;
-const firstName = profile?.name?.split(' ')?.[0] ?? 'Carlos';
+const { cms } = Astro.props;
+const { hero } = cms;
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 ---
 
@@ -19,14 +21,13 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
     <div class="text-center">
       <p class="hero-sub reveal font-display text-xs md:text-sm uppercase tracking-widest text-p5-red mb-4">
-        Hola, soy {firstName} — estudio Ingeniería en Software en Chiapas
+        {hero.kicker}
       </p>
       <h1 id="hero-title" class="hero-title reveal font-display text-3xl md:text-4xl lg:text-5xl xl:text-6xl uppercase leading-tight tracking-wider text-gradient-fusion mb-6">
-        Construyo webs rápidas<br />
-        <span class="text-gradient-fusion-reverse">que convierten</span>
+        {hero.titleLead}{hero.titleAccent && <><br /><span class="text-gradient-fusion-reverse">{hero.titleAccent}</span></>}
       </h1>
       <p class="hero-desc reveal text-fusion-text-muted text-base md:text-lg max-w-2xl mx-auto mb-10">
-        Hago landings que cargan en segundos y apps en Python que ahorran horas de trabajo manual.
+        {hero.subtitle}
       </p>
       <div class="hero-cta-wrap reveal flex flex-col sm:flex-row items-center justify-center gap-4">
         <a href="#projects" class="hero-cta btn-p5 inline-flex">
